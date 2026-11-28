@@ -1,0 +1,17 @@
+[project]
+name = "ask-the-docs"
+version = "0.1.0"
+description = "Chat with any documentation from its llms.txt"
+requires-python = ">=3.11"
+dependencies = [
+    "certifi>=2026.11.20",
+    "langchain>=1,<2",
+    "langchain-openai>=1.8.5",
+    "langchain-pinecone>=0.2.13",
+    "langchain-tavily>=0.2.18",
+    "langchain-text-splitters>=1.2.0",
+    "pinecone>=7.3.0",
+    "python-dotenv>=1.2.4",
+    "requests>=2.34.2",
+    "streamlit>=1.67.0",
+]
