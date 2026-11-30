@@ -8,6 +8,22 @@ that cites the pages it used.
 
 Built with LangChain 1.x, OpenAI, Pinecone, Tavily and Streamlit.
 
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?logo=langchain&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?logo=openai&logoColor=white)
+![Pinecone](https://img.shields.io/badge/Pinecone-000000)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white)
+![License: Apache 2.0](https://img.shields.io/badge/license-Apache%202.0-blue)
+
+## Demo
+
+<a href="docs/demo.mp4"><img src="docs/demo.gif" alt="AskTheDocs demo: LangChain then Stripe documentation" width="860"></a>
+
+*Live test (2× speed) on two documentation sites it had never seen: the LangChain docs, then
+the Stripe docs. Each site is indexed from its `llms.txt` (100 pages), then the agent answers
+with links to the pages it used, listed under **Sources**.*
+[▶ Watch at normal speed](docs/demo.mp4) · The interface is titled *DocMind AI*.
+
 ## How it works
 
 ```
@@ -105,6 +121,10 @@ Started from the *Documentation Helper* project of Eden Marco's course
 *LangChain & LangGraph AI Engineer: Agents, Agentic RAG & MCP* (Udemy). I rebuilt the
 ingestion around `llms.txt`, and added per-site namespaces, idempotent chunk ids, the
 URL safety checks, the source list in the interface and the prompt-injection guard.
+
+## License
+
+[Apache 2.0](LICENSE), like the course project it started from.
 
 ## Author
 
